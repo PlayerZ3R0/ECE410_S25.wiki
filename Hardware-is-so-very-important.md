@@ -1,0 +1,1 @@
+Had to reduce the number of allowed cycles in my program solely based on my source computer not having the processing power to run 500 step attempts at each grid in a timely manner. Reduced to 100.
